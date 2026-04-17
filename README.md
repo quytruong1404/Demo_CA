@@ -38,8 +38,8 @@ Maven 3.6+.
 Clone repository:
 
 Bash
-git clone https://github.com/username/your-repo.git
-cd your-repo
+git clone https://github.com/quytruong1404/Demo_CA.git
+cd demo
 Build project:
 
 Bash
